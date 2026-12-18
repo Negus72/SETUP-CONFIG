@@ -24,7 +24,7 @@ chiedigli "prepara questa postazione seguendo NUOVA-POSTAZIONE.md".
    git clone https://github.com/Negus72/Claude-GitHub.git
    git clone https://github.com/Negus72/Vectorworks.git
    git clone https://github.com/Negus72/Blender.git
-   git clone https://github.com/Negus72/Setup-e-configurazioni.git
+   git clone https://github.com/Negus72/SETUP-CONFIG.git
    ```
 5. Pulsanti **Stato** e **Sync** sopra il prompt di Claude: copia la cartella
    `mods/pulsanti-sync` di questo repository in `%USERPROFILE%\.claude\mods\pulsanti-sync`

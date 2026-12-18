@@ -21,8 +21,8 @@ l'ultima versione all'inizio e la ricarica alla fine. Da questa versione
    così pull e push funzionano senza chiedere la password.
 4. Scarica il repository in una cartella a tua scelta:
    ```
-   git clone https://github.com/Negus72/Setup-e-configurazioni.git
-   cd Setup-e-configurazioni
+   git clone https://github.com/Negus72/SETUP-CONFIG.git
+   cd SETUP-CONFIG
    ```
 5. Avvia Claude **dentro quella cartella** (`claude`). La prima volta ti
    chiederà se ti fidi della cartella: rispondi di sì, altrimenti gli
