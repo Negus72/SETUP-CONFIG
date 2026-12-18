@@ -1,0 +1,14 @@
+# Gli script devono avere fine riga Unix anche su Windows
+*.sh text eol=lf
+
+# Script Windows con fine riga Windows
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.reg text eol=crlf
+# File binari
+*.zip binary
+*.exe binary
+*.msi binary
+*.png binary
+*.jpg binary
